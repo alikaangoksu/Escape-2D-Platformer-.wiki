@@ -1,4 +1,4 @@
-# **Team Members:**
+# **Team Members**
 Ali Kaan Göksu <br>
 Kazım Ataol Özüseven <br>
 Kemal Berke Saka
@@ -9,7 +9,7 @@ Kemal Berke Saka
 * [UI Sketches](https://github.com/alikaangoksu/ceng396-software-engineering/wiki/Requirements#ui-sketches)
 * [Key Use Cases](https://github.com/alikaangoksu/ceng396-software-engineering/wiki/Requirements#key-use-cases)
 * [Architecture](https://github.com/alikaangoksu/ceng396-software-engineering/wiki/Requirements#architecture)
-# **Vision Statement:**
+# **Vision Statement**
 Our goal is create a PC based 2D souls-like platformer game. We aim to challenge players reflexes,speeds and dedications.  In this game player would not be able choice difficulty level. Gameplay-wise player controls character animations with arrow buttons. Game will be consist of consecutive levels. For each level player must reach exit portal in given time while avoiding collisions with enemies and obstacles. If player take a damage or time countdown reaches zero game will over and player must play again from first level. Therefore, there will not a level choice either.
 # **Feature List**
 * **Beat time** <br>
@@ -46,4 +46,12 @@ Changing quality,master volume and sound effect volume.
 1.While game paused player get a menu which include resume and exit. <br>
 2.(Optional) Player click exit button and return to Main Menu. <br>
 
-# **Architecture**
+# **Architecture** 
+We are going to developed 2D Platformer game for PC. For this game we will use Unity Game Engine.Therefore, we will be using C# on Microsoft Visual Studio 2017. We will use Unity Assets for user interface design of game.
+
+## **Backend:**
+* C# 
+* Unity
+
+## **Frontend:**
+* Assets from Unity Asset Store
