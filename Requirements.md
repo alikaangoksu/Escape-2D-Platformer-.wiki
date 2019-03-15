@@ -10,10 +10,14 @@ Kemal Berke Saka
 * [Key Use Cases](https://github.com/alikaangoksu/ceng396-software-engineering/wiki/Requirements#key-use-cases)
 * [Architecture](https://github.com/alikaangoksu/ceng396-software-engineering/wiki/Requirements#architecture)
 # **Vision Statement:**
-Our goal is create a PC based 2D souls-like platformer game. We aim to challenge players reflexes,speeds and dedications.  In this game player would not be able choice difficulty level. Gameplay-wise player controls character animations with arrow buttons. Game will be consist of consecutive levels. For each level player must reach exit portal in given time while avoiding collisions with enemies and obstacles. To pass through portal player must collect three coin which spread on each level. If player take a damage or time countdown reaches zero game will over and player must play again from first level. Therefore, there will not a level choice either.
+Our goal is create a PC based 2D souls-like platformer game. We aim to challenge players reflexes,speeds and dedications.  In this game player would not be able choice difficulty level. Gameplay-wise player controls character animations with arrow buttons. Game will be consist of consecutive levels. For each level player must reach exit portal in given time while avoiding collisions with enemies and obstacles. If player take a damage or time countdown reaches zero game will over and player must play again from first level. Therefore, there will not a level choice either.
 # **Feature List**
-
-
+* **Beat time** <br>
+It will record how much time spend for finishing the game.
+* **Collectable** <br>
+To pass through portal player must collect three coin which spread on each level.
+* **Death Counter** <br>
+Count how many times you died in this run. 
 # **Use Case Diagram**
 ![](https://user-images.githubusercontent.com/47613498/54433573-43f1ad80-473d-11e9-96aa-b98e382f9134.png)
 
@@ -29,6 +33,7 @@ Our goal is create a PC based 2D souls-like platformer game. We aim to challenge
 * **Sample Game Overview** <br>
 ![](https://user-images.githubusercontent.com/47613498/54433689-887d4900-473d-11e9-9742-442432f507f7.png)
 # **Key Use Cases**
-
+ **Play Game**
+1.Player click start game button.
 
 # **Architecture**
