@@ -18,6 +18,8 @@ It will record how much time spend for finishing the game.
 To pass through portal player must collect three coin which spread on each level.
 * **Death Counter** <br>
 Count how many times you died in this run. 
+* **Settings Menu** <br>
+Changing quality,master volume and sound effect volume.
 # **Use Case Diagram**
 ![](https://user-images.githubusercontent.com/47613498/54433573-43f1ad80-473d-11e9-96aa-b98e382f9134.png)
 
@@ -33,8 +35,15 @@ Count how many times you died in this run.
 * **Sample Game Overview** <br>
 ![](https://user-images.githubusercontent.com/47613498/54433689-887d4900-473d-11e9-9742-442432f507f7.png)
 # **Key Use Cases**
- **Play Game**
+## **Settings Menu** <br>
+1.Player clicks Settings button from main menu. <br>
+2.Player changing master volume and sound effect volume by using sidebar.<br>
+ ## **Play Game** <br>
 1.Player click Start Game button.<br>
-2.User play the game. <br>
+2.User can interact seamless game flow . <br>
 3.After game is over,user gets button to return Main Menu. <br>
+## **Pause Menu** <br>
+1.While game paused player get a menu which include resume and exit. <br>
+2.(Optional) Player click exit button and return to Main Menu. <br>
+
 # **Architecture**
