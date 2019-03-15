@@ -1,2 +1,3 @@
-# Team Members:
+**# Team Members:**
 Ali Kaan Göksu,Kazım Ataol Özüseven,Kemal Berke Saka
+**# Table of Contents**
