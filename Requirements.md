@@ -34,6 +34,7 @@ Count how many times you died in this run.
 ![](https://user-images.githubusercontent.com/47613498/54433689-887d4900-473d-11e9-9742-442432f507f7.png)
 # **Key Use Cases**
  **Play Game**
-1.Player click start game button.
-
+1.Player click Start Game button.<br>
+2.User play the game. <br>
+3.After game is over,user gets button to return Main Menu. <br>
 # **Architecture**
