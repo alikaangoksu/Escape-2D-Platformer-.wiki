@@ -37,10 +37,10 @@ Changing quality,master volume and sound effect volume.
 # **Key Use Cases**
 ## **Settings Menu** <br>
 1.Player clicks Settings button from main menu. <br>
-2.Player changing master volume and sound effect volume by using sidebar.<br>
+2.Player can changing master volume and sound effect volume by using sidebar.<br>
  ## **Play Game** <br>
 1.Player click Start Game button.<br>
-2.User can interact seamless game flow . <br>
+2.Player can interact seamless game flow . <br>
 3.After game is over,user gets button to return Main Menu. <br>
 ## **Pause Menu** <br>
 1.While game paused player get a menu which include resume and exit. <br>
