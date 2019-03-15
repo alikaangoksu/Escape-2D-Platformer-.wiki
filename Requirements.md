@@ -13,7 +13,7 @@ Our goal is create a PC based 2D souls-like platformer game. We aim to challenge
 
 
 # **Use Case Diagram**
-[Use Case](https://user-images.githubusercontent.com/47613498/54433419-d34a9100-473c-11e9-88f2-c942394a9911.png)
+(https://user-images.githubusercontent.com/47613498/54433419-d34a9100-473c-11e9-88f2-c942394a9911.png)
 
 # **UI Sketches**
 
