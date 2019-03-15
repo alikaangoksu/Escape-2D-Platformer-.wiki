@@ -13,8 +13,8 @@ Our goal is create a PC based 2D souls-like platformer game. We aim to challenge
 
 
 # **Use Case Diagram**
+![](http://prntscr.com/mya7rv)
 
-![Use Case Diagram](http://prntscr.com/mya7rv)
 # **UI Sketches**
 
 
