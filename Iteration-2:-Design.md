@@ -9,7 +9,7 @@ Kemal Berke Saka
 * [UI Sketches](https://github.com/alikaangoksu/ceng396-software-engineering/wiki/Iteration-2:-Design#ui-sketches)
 * [Key Use Cases](https://github.com/alikaangoksu/ceng396-software-engineering/wiki/Iteration-2:-Design#key-use-cases)
 * [Architecture](https://github.com/alikaangoksu/ceng396-software-engineering/wiki/Iteration-2:-Design#architecture)
-* 
+* [Initial Code](https://github.com/alikaangoksu/ceng396-software-engineering/wiki/Iteration-2:-Design#initial-code)
 # **Vision Statement**
 Our goal is create a PC based 2D souls-like platformer game. We aim to challenge players reflexes,speeds and dedications.  In this game player would not be able choice difficulty level. Gameplay-wise player controls character animations with arrow buttons. Game will be consist of consecutive levels. For each level player must reach exit portal in given time while avoiding collisions with enemies and obstacles. If player take a damage or time countdown reaches zero game will over and player must play again from first level. Therefore, there will not a level choice either.
 # **Feature List**
