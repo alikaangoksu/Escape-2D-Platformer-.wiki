@@ -6,6 +6,7 @@ Kemal Berke Saka
 * [Vision Statement](https://github.com/alikaangoksu/ceng396-software-engineering/wiki/Iteration-2:-Design#vision-statement)
 * [Feature List](https://github.com/alikaangoksu/ceng396-software-engineering/wiki/Iteration-2:-Design#feature-list)
 * [Use Case Diagram](https://github.com/alikaangoksu/ceng396-software-engineering/wiki/Iteration-2:-Design#use-case-diagram)
+* [UML Class Diagram](https://github.com/alikaangoksu/ceng396-software-engineering/wiki/Iteration-2%3A-Design/_edit#uml-class-diagram)
 * [UI Sketches](https://github.com/alikaangoksu/ceng396-software-engineering/wiki/Iteration-2:-Design#ui-sketches)
 * [Key Use Cases](https://github.com/alikaangoksu/ceng396-software-engineering/wiki/Iteration-2:-Design#key-use-cases)
 * [Architecture](https://github.com/alikaangoksu/ceng396-software-engineering/wiki/Iteration-2:-Design#architecture)
@@ -23,7 +24,8 @@ Count how many times you died in this run.
 Changing quality,master volume and sound effect volume.
 # **Use Case Diagram**
 ![](https://user-images.githubusercontent.com/47613498/54433573-43f1ad80-473d-11e9-96aa-b98e382f9134.png)
-
+#  **UML Class Diagram**
+will be adding soon
 #  **UI Sketches**
  * **Start/Main Menu** <br>
 ![](https://user-images.githubusercontent.com/47613498/54433675-831ffe80-473d-11e9-92c6-00806f41ec9f.png)
