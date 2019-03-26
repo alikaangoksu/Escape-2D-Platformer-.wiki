@@ -6,7 +6,7 @@ Kemal Berke Saka
 * [Vision Statement](https://github.com/alikaangoksu/ceng396-software-engineering/wiki/Iteration-2:-Design#vision-statement)
 * [Feature List](https://github.com/alikaangoksu/ceng396-software-engineering/wiki/Iteration-2:-Design#feature-list)
 * [Use Case Diagram](https://github.com/alikaangoksu/ceng396-software-engineering/wiki/Iteration-2:-Design#use-case-diagram)
-* [UML Class Diagram](https://github.com/alikaangoksu/ceng396-software-engineering/wiki/Iteration-2%3A-Design/_edit#uml-class-diagram)
+* [UML Class Diagram](https://github.com/alikaangoksu/ceng396-software-engineering/wiki/Iteration-2%3A-Design/#uml-class-diagram)
 * [UI Sketches](https://github.com/alikaangoksu/ceng396-software-engineering/wiki/Iteration-2:-Design#ui-sketches)
 * [Key Use Cases](https://github.com/alikaangoksu/ceng396-software-engineering/wiki/Iteration-2:-Design#key-use-cases)
 * [Architecture](https://github.com/alikaangoksu/ceng396-software-engineering/wiki/Iteration-2:-Design#architecture)
