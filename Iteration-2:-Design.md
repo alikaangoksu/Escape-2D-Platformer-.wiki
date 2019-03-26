@@ -55,3 +55,5 @@ We are going to developed 2D Platformer game for PC. For this game we will use U
 
 ## **Frontend:**
 * Assets from Unity Asset Store
+# **Initial Code**
+Here is the [link](https://github.com/alikaangoksu/ceng396-software-engineering/blob/master/prototyping/PlayerMovement.cs) for the initial code for character movements.
