@@ -25,7 +25,7 @@ Changing quality,master volume and sound effect volume.
 # **Use Case Diagram**
 ![](https://user-images.githubusercontent.com/47613498/54433573-43f1ad80-473d-11e9-96aa-b98e382f9134.png)
 #  **UML Class Diagram**
-will be adding soon
+![](https://user-images.githubusercontent.com/47613498/55108187-1107cc00-50e4-11e9-9ec2-8722d1b9af17.jpg)
 #  **UI Sketches**
  * **Start/Main Menu** <br>
 ![](https://user-images.githubusercontent.com/47613498/54433675-831ffe80-473d-11e9-92c6-00806f41ec9f.png)
