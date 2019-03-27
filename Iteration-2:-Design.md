@@ -1,7 +1,7 @@
 # **Team Members**
 Ali Kaan Göksu <br>
 Kazım Ataol Özüseven <br>
-Kemal Berke Saka
+Kemal Berke
 # **Table of Contents**
 * [Vision Statement](https://github.com/alikaangoksu/ceng396-software-engineering/wiki/Iteration-2:-Design#vision-statement)
 * [Feature List](https://github.com/alikaangoksu/ceng396-software-engineering/wiki/Iteration-2:-Design#feature-list)
