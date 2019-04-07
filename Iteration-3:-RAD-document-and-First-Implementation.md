@@ -70,3 +70,13 @@ Else if you fail on anywhere you must starting from first level.You had only one
 ### d.Dynamic model
 ### e.User interface
 ![](https://user-images.githubusercontent.com/47613498/54433675-831ffe80-473d-11e9-92c6-00806f41ec9f.png)
+# 4.Glossary
+**2D** :abbreviation for two-dimensional <br>
+**Level**: Each of a series of stages of increasing difficulty through which a player may progress, completing one stage in order to reach the next. <br>
+**Obstacle:** Something that blocks you so that movement, going forward, or action is prevented or made more difficult<br>
+**Platformer**: Platform games, or platformers, are a video game genre and subgenre of action game. In a platformer the player controlled character must jump and climb between suspended platforms while avoiding obstacles. <br>
+**Portal**:a hole connected from one point to the next. <br>
+**Soul-like**:A game that features elements similar to the game Dark Souls. 
+e.g. skill based, steep difficulty,punishing deaths. <br>
+**Traps**:Something by which one is caught or stopped unawares <br>
+**Unity Game Engine**:Unity is a cross-platform real-time engine developed by Unity Technologies. 
