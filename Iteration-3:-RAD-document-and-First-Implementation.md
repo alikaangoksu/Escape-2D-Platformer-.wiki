@@ -25,7 +25,7 @@ No system is in place.
 # 3.Proposed System
 ## i.Overview
 ## ii.Functional requirements
-* Player can access main menu
+* Player can access main menu.
 * Player can adjust settings.
 * Player can view character controls.
 * Player can pause the game.
