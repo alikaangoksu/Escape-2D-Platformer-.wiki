@@ -22,5 +22,9 @@ Objective of this game is provides player a chance to test his/her limits on uni
 ### g.Packaging
 ## iv.System Models
 ### a.Scenarios
+There is only one scenario.When you start to playing the game you will spawn on starting portal,
+and then you must collect coins for opening to exit portal. Of course, you will face with some difficulties which 
+are obstacles, traps and enemies. In addition, you will race versus time. If you skip all of these and reach to exit portal you will pass to next level.
+Else if you fail on anywhere you must starting from first level.You had only one chance. Good luck.
 ### b.Use case model
 ### c.Object model
