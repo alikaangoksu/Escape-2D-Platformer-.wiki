@@ -33,13 +33,18 @@ Objective of this game is provides player a chance to test his/her limits on uni
 * Player can exit from the game.
 ## iii.Non Functional requirements
 ### a.Usability
+* Since its a souls-like game player needs some experience for advance to further levels.
+* User Interface of game will be basic so it will be familiar to players.
 ### b.Reliability
 ### c.Performance
 ### d.Supportability
 ### e.Implementation
-
+* The implementation of the game will be on C#.
+* We use Unity Game Engine as engine.
 ### f.Interface
 ### g.Packaging
+### h.Legal
+For now our games does not have commercial purposes so there is no legal requirements.
 ## iv.System Models
 ### a.Scenarios
 There is only one scenario.When you start to playing the game you will spawn on starting portal,
