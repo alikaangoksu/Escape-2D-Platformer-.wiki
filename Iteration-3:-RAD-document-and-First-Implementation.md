@@ -37,6 +37,11 @@ Objective of this game is provides player a chance to test his/her limits on uni
 * User Interface of game will be basic so it will be familiar to players.
 ### b.Reliability
 ### c.Performance
+* 
+* There are time limit for each level.
+* Only one concurrent user permitted since the game is singleplayer.
+* This is not online game so we do not expect having latency.
+
 ### d.Supportability
 ### e.Implementation
 * The implementation of the game will be on C#.
