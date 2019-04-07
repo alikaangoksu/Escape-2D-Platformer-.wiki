@@ -2,7 +2,9 @@
 ## i.Purpose of the system
 In this project our purpose is to developed a 2D souls-like platformer game which challenge players <br>reflexes,speeds and dedications.
 ## ii.Scope of the system
+
 ## iii.Objectives and success criteria of the project
+Objective of this game is provides player a chance to test his/her limits on unique designed levels.Our success criteria in this game is provide to good player experience.
 ## iv.Definitions, acronyms, and abbreviations
 ## v.References
 ## vi.Overview
