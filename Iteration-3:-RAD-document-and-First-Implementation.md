@@ -49,7 +49,10 @@ Objective of this game is provides player a chance to test his/her limits on uni
 * The implementation of the game will be on C#.
 * We use Unity Game Engine as engine.
 ### f.Interface
+
 ### g.Packaging
+* We expect hundreds of installation for this game.
+* There is no constraints on installation.
 ### h.Legal
 For now our games does not have commercial purposes so there is no legal requirements or liabilities.
 ## iv.System Models
