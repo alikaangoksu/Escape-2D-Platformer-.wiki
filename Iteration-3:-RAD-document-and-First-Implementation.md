@@ -36,6 +36,8 @@ Objective of this game is provides player a chance to test his/her limits on uni
 * Since its a souls-like game player needs some experience for advance to further levels.
 * User Interface of game will be basic so it will be familiar to players.
 ### b.Reliability
+* It will be highly reliable game since we do not take any personal information from user.
+* Restarting system cause you start the game from beginning since there are no load or level select option.
 ### c.Performance
 * There are time limit for each level.
 * Only one concurrent user permitted since the game is singleplayer.
