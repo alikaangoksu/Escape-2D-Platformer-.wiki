@@ -21,7 +21,7 @@ Objective of this game is provides player a chance to test his/her limits on uni
 * https://unity3d.com/learn/tutorials/s/2d-game-creation
 * https://www.tutorialspoint.com/csharp/
 # 2.Current System
-No system is in place
+No system is in place.
 # 3.Proposed System
 ## i.Overview
 ## ii.Functional requirements
