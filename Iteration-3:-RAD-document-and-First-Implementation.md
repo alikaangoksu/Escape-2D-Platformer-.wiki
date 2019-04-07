@@ -17,6 +17,9 @@ Objective of this game is provides player a chance to test his/her limits on uni
 * Exit Game
    * Close the game apllication.
 ## v.References
+* http://www.idmaajournal.org/2016/06/using-platform-adventure-mechanics-for-gamification-research/
+* https://unity3d.com/learn/tutorials/s/2d-game-creation
+* https://www.tutorialspoint.com/csharp/
 ## vi.Overview
 # 2.Current System
 # 3.Proposed System
