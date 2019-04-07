@@ -42,3 +42,6 @@ Else if you fail on anywhere you must starting from first level.You had only one
 ### b.Use case model
 ![](https://user-images.githubusercontent.com/47613498/55683918-fb00d380-594d-11e9-84f2-e4c39c4299c4.png)
 ### c.Object model
+### d.Dynamic model
+### e.User interface
+![](https://user-images.githubusercontent.com/47613498/54433675-831ffe80-473d-11e9-92c6-00806f41ec9f.png)
