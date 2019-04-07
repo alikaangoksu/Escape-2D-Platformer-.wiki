@@ -6,6 +6,16 @@ In this project our purpose is to developed a 2D souls-like platformer game whic
 ## iii.Objectives and success criteria of the project
 Objective of this game is provides player a chance to test his/her limits on unique designed levels.Our success criteria in this game is provide to good player experience.
 ## iv.Definitions, acronyms, and abbreviations
+* Start Game
+   * It will start a new run.
+* Controls
+   * Shows keybindings for character movements.
+* Settings
+   * Configure settings like sound volume.
+* Main Menu
+   * Return to main menu.
+* Exit Game
+   * Close the game apllication.
 ## v.References
 ## vi.Overview
 # 2.Current System
