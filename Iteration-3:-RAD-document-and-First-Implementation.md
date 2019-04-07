@@ -1,5 +1,6 @@
 # 1.Introduction
 ## i.Purpose of the system
+In this project our purpose is to developed a 2D souls-like platformer game which challenge players <br>reflexes,speeds and dedications.
 ## ii.Scope of the system
 ## iii.Objectives and success criteria of the project
 ## iv.Definitions, acronyms, and abbreviations
