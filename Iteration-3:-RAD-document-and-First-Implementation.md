@@ -25,12 +25,19 @@ Objective of this game is provides player a chance to test his/her limits on uni
 # 3.Proposed System
 ## i.Overview
 ## ii.Functional requirements
+* Player can access main menu
+* Player can adjust settings.
+* Player can view character controls.
+* Player can pause the game.
+* Player can resume the game.
+* Player can exit from the game.
 ## iii.Non Functional requirements
 ### a.Usability
 ### b.Reliability
 ### c.Performance
 ### d.Supportability
 ### e.Implementation
+
 ### f.Interface
 ### g.Packaging
 ## iv.System Models
