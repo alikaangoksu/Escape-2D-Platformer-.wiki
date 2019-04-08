@@ -24,6 +24,7 @@ Objective of this game is provides player a chance to test his/her limits on uni
 No system is in place.
 # 3.Proposed System
 ## i.Overview
+This section presents a functional overview of the system
 ## ii.Functional requirements
 * Player can access main menu.
 * Player can adjust settings.
