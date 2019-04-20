@@ -15,6 +15,7 @@ Start Game
 		Exit Game
 			Close the game apllication.
 ### **iv.References**
+https://doc.lagout.org/programmation/Java/Object-Oriented%20Software%20Engineering%20using%20UML%2C%20Patterns%2C%20and%20Java%20%283rd%20ed.%29%20%5BBruegge%20%26%20Dutoit%202009-08-08%5D.pdf
 ### **v.Overview**
 ##  **2.Current software architecture**
 ##  **3.Proposed software architecture**
