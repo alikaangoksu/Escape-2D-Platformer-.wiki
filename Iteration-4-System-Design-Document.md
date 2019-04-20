@@ -24,7 +24,7 @@ Start Game
 ##  **3.Proposed software architecture**
 ### **i.Overview**
 ### **ii.Subsystem decomposition**
-![](https://user-images.githubusercontent.com/48490125/56460130-7fb80c80-63a6-11e9-9564-d60bfe0c2dcb.jpeg)
+![](https://user-images.githubusercontent.com/47613498/56460155-e0474980-63a6-11e9-900d-f49a7487285c.png)
 ### **iii.Hardware/software mapping**
  In hardware/software mapping, our program work on each client computer. We don't need server machine because our game data stored in own device.Our software part (game program) fully run on the hardware part (loaded device).
 ### **iv.Persistent data management**
