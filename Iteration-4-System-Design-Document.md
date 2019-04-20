@@ -1,9 +1,19 @@
 # **System Design Document (SDD)**
 ##  **1.Introduction**
-In this project our purpose is to developed a 2D souls-like platformer game which challenge players reflexes,speeds and dedications.
 ### **i.Purpose of the system**
+In this project our purpose is to developed a 2D souls-like platformer game which challenge players reflexes,speeds and dedications.
 ### **ii.Design goals**
 ### **iii.Definitions, acronyms, and abbreviations**
+Start Game
+			It will start a new run.
+		Controls
+			Shows keybindings for character movements.
+		Settings
+			Configure settings like sound volume.
+		Main Menu
+			Return to main menu.
+		Exit Game
+			Close the game apllication.
 ### **iv.References**
 ### **v.Overview**
 ##  **2.Current software architecture**
