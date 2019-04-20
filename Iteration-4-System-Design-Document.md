@@ -17,6 +17,7 @@ Start Game
 ### **iv.References**
 * Object-Oriented Software Engineering Using UML, Patterns, and Java™ ,Third Edition, Bernd Bruegge & Allen H. Dutoit 
 * https://www.projectmanagementdocs.com/template/project-documents/system-design-document
+* https://docs.unity3d.com/Manual/class-Camera.html
 
 ### **v.Overview**
 ##  **2.Current software architecture**
