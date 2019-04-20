@@ -15,7 +15,9 @@ Start Game
 		Exit Game
 			Close the game apllication.
 ### **iv.References**
-Object-Oriented Software Engineering Using UML, Patterns, and Java™ ,Third Edition, Bernd Bruegge & Allen H. Dutoit
+* Object-Oriented Software Engineering Using UML, Patterns, and Java™ ,Third Edition, Bernd Bruegge & Allen H. Dutoit 
+* https://www.projectmanagementdocs.com/template/project-documents/system-design-document
+
 ### **v.Overview**
 ##  **2.Current software architecture**
 ##  **3.Proposed software architecture**
