@@ -22,6 +22,7 @@ https://doc.lagout.org/programmation/Java/Object-Oriented%20Software%20Engineeri
 ### **i.Overview**
 ### **ii.Subsystem decomposition**
 ### **iii.Hardware/software mapping**
+ In hardware/software mapping, our program work on each client computer. We don't need server machine because our game data stored in own device.Our software part (game program) fully run on the hardware part (loaded device).
 ### **iv.Persistent data management**
 ### **v.Access control and security**
 ### **vi.Global software control**
