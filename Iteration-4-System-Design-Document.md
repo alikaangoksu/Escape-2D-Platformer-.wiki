@@ -31,5 +31,6 @@ Start Game
 ### **v.Access control and security**
 There is no access control and security in our game.
 ### **vi.Global software control**
+There is no Global Software Control in our game.
 ###  **vii.Boundary conditions**
 ##  **4.Subsystem services**
