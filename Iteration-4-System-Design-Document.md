@@ -28,6 +28,7 @@ Start Game
  In hardware/software mapping, our program work on each client computer. We don't need server machine because our game data stored in own device.Our software part (game program) fully run on the hardware part (loaded device).
 ### **iv.Persistent data management**
 ### **v.Access control and security**
+There is no access control and security in our game.
 ### **vi.Global software control**
 ###  **vii.Boundary conditions**
 ##  **4.Subsystem services**
