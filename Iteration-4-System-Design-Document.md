@@ -3,6 +3,7 @@
 ### **i.Purpose of the system**
 In this project our purpose is to developed a 2D souls-like platformer game which challenge players reflexes,speeds and dedications.
 ### **ii.Design goals**
+
 ### **iii.Definitions, acronyms, and abbreviations**
 Start Game
 			It will start a new run.
@@ -31,6 +32,7 @@ This section presents informations about software and hardware parts of the proj
 ### **iii.Hardware/software mapping**
  In hardware/software mapping, our program work on each client computer. We don't need server machine because our game data stored in own device.Our software part (game program) fully run on the hardware part (loaded device).
 ### **iv.Persistent data management**
+
 ### **v.Access control and security**
 There is no access control and security in our game.
 ### **vi.Global software control**
@@ -38,3 +40,4 @@ There is no Global Software Control in our game.
 ###  **vii.Boundary conditions**
 When you open the game you can see Main Menu at the begining then you should click "Start Game" option. After that the map has initialized and you can start playing. When you die during a level you will go back to the Main Menu directly. After that you can play again or shutdown the game. 
 ##  **4.Subsystem services**
+We are using 2 part of subsystem services , first one is interface part it includes "Play Game" option. Second one is "Application Logic" part it includes "World , Actor , Static Object , Time and Level" parts.
