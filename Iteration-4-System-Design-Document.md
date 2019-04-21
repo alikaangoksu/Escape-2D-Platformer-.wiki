@@ -25,6 +25,7 @@ Start Game
    
 ##  **3.Proposed software architecture**
 ### **i.Overview**
+This section presents informations about software and hardware parts of the project.
 ### **ii.Subsystem decomposition**
 ![](https://user-images.githubusercontent.com/47613498/56460155-e0474980-63a6-11e9-900d-f49a7487285c.png)
 ### **iii.Hardware/software mapping**
