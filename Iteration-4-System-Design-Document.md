@@ -36,4 +36,5 @@ There is no access control and security in our game.
 ### **vi.Global software control**
 There is no Global Software Control in our game.
 ###  **vii.Boundary conditions**
+When you open the game you can see Main Menu at the begining then you should click "Start Game" option. After that the map has initialized and you can start playing. When you die during a level you will go back to the Main Menu directly. After that you can play again or shutdown the game. 
 ##  **4.Subsystem services**
