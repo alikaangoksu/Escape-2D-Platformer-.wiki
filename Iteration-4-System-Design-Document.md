@@ -3,7 +3,7 @@
 ### **i.Purpose of the system**
 In this project our purpose is to developed a 2D souls-like platformer game which challenge players reflexes,speeds and dedications.
 ### **ii.Design goals**
-
+The game is easily reachable and playable for everybody. You can see mapping of hardware, persistent data management and boundary conditions at the bottom of the page. There is no access control policy and global control flow because playing this game is so simple you can start playing when you click play game at main menu.
 ### **iii.Definitions, acronyms, and abbreviations**
 Start Game
 			It will start a new run.
