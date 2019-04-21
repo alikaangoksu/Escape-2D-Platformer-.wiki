@@ -20,6 +20,7 @@ Start Game
 * https://docs.unity3d.com/Manual/class-Camera.html
 
 ### **v.Overview**
+   This section presents introduction and design goals of the project.
 ##  **2.Current software architecture**
    
 ##  **3.Proposed software architecture**
