@@ -43,3 +43,5 @@ When you open the game you can see Main Menu at the begining then you should cli
 We are using 2 part of subsystem services , first one is interface part it includes "Play Game" option. Second one is "Application Logic" part it includes "World , Actor , Static Object , Time and Level" parts.
 ## **Glossary**
 **2D** :abbreviation for two-dimensional <br>
+**Platformer**: Platform games, or platformers, are a video game genre and subgenre of action game. In a platformer the player controlled character must jump and climb between suspended platforms while avoiding obstacles. <br>
+**Soul-like**:A game that features elements similar to the game Dark Souls. e.g. skill based, steep difficulty,punishing deaths. <br>
