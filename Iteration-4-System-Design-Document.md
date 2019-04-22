@@ -40,4 +40,12 @@ There is no Global Software Control in our game.
 ###  **vii.Boundary conditions**
 When you open the game you can see Main Menu at the begining then you should click "Start Game" option. After that the map has initialized and you can start playing. When you die during a level you will go back to the Main Menu directly. After that you can play again or shutdown the game. 
 ##  **4.Subsystem services**
-We are using 2 part of subsystem services , first one is interface part it includes "Play Game" option. Second one is "Application Logic" part it includes "World , Actor , Static Object , Time and Level" parts.
+Boundary Conditions:  System initialization and shutdown often represent much of
+the complexity of a system, especially in a distributed environment. Initialization,
+shutdown, and exception handling have an impact on the interface of all subsystems.
+Hardware/Software Mapping: Addressing hardware/software mapping issues
+often leads to the definition of additional subsystems dedicated to moving data from
+one node to another, dealing with concurrency, and reliability issues.
+Persistent Data Management: Persistent data represents a bottleneck in the system on
+many different fronts: most functionality in system is concerned with creating or
+manipulating persistent data.
