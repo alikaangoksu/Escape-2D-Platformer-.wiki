@@ -45,3 +45,12 @@ We are using 2 part of subsystem services , first one is interface part it inclu
 **2D** :abbreviation for two-dimensional <br>
 **Platformer**: Platform games, or platformers, are a video game genre and subgenre of action game. In a platformer the player controlled character must jump and climb between suspended platforms while avoiding obstacles. <br>
 **Soul-like**:A game that features elements similar to the game Dark Souls. e.g. skill based, steep difficulty,punishing deaths. <br>
+**Boundary Conditions**:  System initialization and shutdown often represent much of
+the complexity of a system, especially in a distributed environment. Initialization,
+shutdown, and exception handling have an impact on the interface of all subsystems.<br>
+**Hardware/Software Mapping**: Addressing hardware/software mapping issues
+often leads to the definition of additional subsystems dedicated to moving data from
+one node to another, dealing with concurrency, and reliability issues.<br>
+**Persistent Data Management**: Persistent data represents a bottleneck in the system on
+many different fronts: most functionality in system is concerned with creating or
+manipulating persistent data.<br>
