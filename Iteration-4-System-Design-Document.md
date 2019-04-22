@@ -34,7 +34,7 @@ This section presents informations about software and hardware parts of the proj
 ### **iv.Persistent data management**
 
 ### **v.Access control and security**
-There is no access control and security in our game.
+There is no access control and security in our game.Since we do not gather any information from user.
 ### **vi.Global software control**
 There is no Global Software Control in our game.
 ###  **vii.Boundary conditions**
