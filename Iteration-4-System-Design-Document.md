@@ -42,3 +42,4 @@ When you open the game you can see Main Menu at the begining then you should cli
 ##  **4.Subsystem services**
 We are using 2 part of subsystem services , first one is interface part it includes "Play Game" option. Second one is "Application Logic" part it includes "World , Actor , Static Object , Time and Level" parts.
 ## **Glossary**
+**2D** :abbreviation for two-dimensional <br>
