@@ -41,3 +41,4 @@ There is no Global Software Control in our game.
 When you open the game you can see Main Menu at the begining then you should click "Start Game" option. After that the map has initialized and you can start playing. When you die during a level you will go back to the Main Menu directly. After that you can play again or shutdown the game. 
 ##  **4.Subsystem services**
 We are using 2 part of subsystem services , first one is interface part it includes "Play Game" option. Second one is "Application Logic" part it includes "World , Actor , Static Object , Time and Level" parts.
+## **Glossary**
