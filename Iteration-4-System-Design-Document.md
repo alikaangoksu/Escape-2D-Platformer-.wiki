@@ -54,3 +54,8 @@ one node to another, dealing with concurrency, and reliability issues.<br>
 **Persistent Data Management**: Persistent data represents a bottleneck in the system on
 many different fronts: most functionality in system is concerned with creating or
 manipulating persistent data.<br>
+**Global Control Flow**: The choice of control flow has
+an impact on the interfaces of subsystems. If an event-driven control flow is selected,
+262 Chapter 7 • System Design: Addressing Design Goals
+subsystems will provide event handlers. If threads are selected, subsystems must
+guarantee mutual exclusion in critical sections.<br>
