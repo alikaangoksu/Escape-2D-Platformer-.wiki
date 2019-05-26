@@ -1,6 +1,6 @@
 # 1.Introduction
 ## i.Purpose of the system
-In this project our purpose is to developed a 2D souls-like platformer game which challenge players reflexes,speeds and dedications.
+In this project our purpose is  developed a 2D souls-like platformer game which challenge players reflexes,speeds and dedications.
 ## ii.Scope of the system
 This is a game which aimed to player lead the main character to the exit portals in each level in given time limit while avoid enemies,traps and obstacles.  
 ## iii.Objectives and success criteria of the project
