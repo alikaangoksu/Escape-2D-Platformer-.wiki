@@ -69,6 +69,10 @@ Else if you fail on anywhere you must starting from first level.You had only one
 ### c.Object model
 ![](https://user-images.githubusercontent.com/47613498/55685135-60a78c80-595b-11e9-9fca-495885d1b1c5.png)
 ### d.Dynamic model
+![](https://user-images.githubusercontent.com/47613498/58383550-f9b06680-7fe0-11e9-8c03-2f88aee5d8b8.png)
+
+![](https://user-images.githubusercontent.com/47613498/58383549-f9b06680-7fe0-11e9-9c30-e3acfc30f2f7.png)
+
 ### e.User interface
 ![](https://user-images.githubusercontent.com/47613498/54433675-831ffe80-473d-11e9-92c6-00806f41ec9f.png)
 # 4.Glossary
