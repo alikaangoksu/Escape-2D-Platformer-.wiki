@@ -32,6 +32,8 @@ This section presents informations about software and hardware parts of the proj
 ### **iii.Hardware/software mapping**
  In hardware/software mapping, our program work on each client computer. We don't need server machine because our game data stored in own device.Our software part (game program) fully run on the hardware part (loaded device).
 ### **iv.Persistent data management**
+For keep players settings choice we have used JSON.
+
 
 ### **v.Access control and security**
 There is no access control and security in our game.Since we do not gather any information from user.
