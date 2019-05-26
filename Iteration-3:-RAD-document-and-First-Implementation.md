@@ -65,7 +65,7 @@ and then you must collect coins for opening to exit portal. Of course, you will 
 are obstacles, traps and enemies. In addition, you will race versus time. If you skip all of these and reach to exit portal you will pass to next level.
 Else if you fail on anywhere you must starting from first level.You had only one chance. Good luck.
 ### b.Use case model
-![](https://user-images.githubusercontent.com/47613498/55683918-fb00d380-594d-11e9-84f2-e4c39c4299c4.png)
+![](https://user-images.githubusercontent.com/47613498/58383582-4a27c400-7fe1-11e9-8f32-aecc80a00053.png)
 ### c.Object model
 ![](https://user-images.githubusercontent.com/47613498/55685135-60a78c80-595b-11e9-9fca-495885d1b1c5.png)
 ### d.Dynamic model
