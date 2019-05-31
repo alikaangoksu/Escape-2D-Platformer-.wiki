@@ -23,7 +23,7 @@ Start Game
 ### **v.Overview**
    This section presents introduction and design goals of the project.
 ##  **2.Current software architecture**
- Currently we are using C# and Unity for the backend , for frontend we are using assets from Unity Asset Store.
+ Currently we are using C# and Unity for the backend , for frontend we are using assets from Unity Asset Store and JSON for the data interchanged.
 ##  **3.Proposed software architecture**
 ### **i.Overview**
 This section presents informations about software and hardware parts of the project.
