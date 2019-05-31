@@ -1,4 +1,7 @@
  #  Welcome to the Platformer wiki!
+## About the Project
+We developed this game within the scope of CENG396 Software Engineering Course.Detailed information about the course can be found in the following course page.
+[Ceng 396 Course Page](https://piazza.com/cankaya.edu.tr/spring2019/ceng396/home)
 
 ## Project Information
 In this project our purpose is developed a 2D souls-like platformer game which challenge players reflexes,speeds and dedications.
