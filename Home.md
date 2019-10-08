@@ -17,4 +17,3 @@ You can directly access listed documents from below;
 *  Kazım Ataol Özüseven 201411049
 *  Kemal Berke Saka 201411051
 *  Alim Geyik 201411023
-![](https://user-images.githubusercontent.com/47613498/58730052-b47ea100-83f3-11e9-93ce-51437689c48c.png)
